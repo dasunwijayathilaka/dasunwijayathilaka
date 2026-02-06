@@ -1,294 +1,322 @@
+<!-- ===================================================================================== -->
+<!--                          PROFESSIONAL PROFILE HEADER                                  -->
+<!-- ===================================================================================== -->
+
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=venom&height=300&text=Dasun%20Wijayathilaka&fontSize=70&color=0:ff69b4,25:da70d6,50:ba55d3,75:9370db,100:8a2be2&stroke=ff69b4&strokeWidth=2&animation=fadeIn&fontColor=ffffff&desc=Full%20Stack%20Developer%20×%20Data%20Scientist&descSize=20&descAlignY=68)
-
-<div align="center">
- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=DA70D6&center=true&vCenter=true&random=false&width=700&lines=Frontend+Developer+%26+UI%2FUX+Designer;Crafting+Exceptional+User+Experiences;Designing+Intuitive+Digital+Interfaces;Building+Modern+Web+Solutions" alt="Typing SVG" />
-</div>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=DASUN%20WIJAYATHILAKA&fontSize=40&fontAlign=50&fontAlignY=35&color=gradient&customColorList=12,14,18,20,24&animation=twinkling&desc=QA%20Engineer%&descSize=16&descAlign=50&descAlignY=55" />
+<br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/Full%20Stack-Developer-ff69b4?style=for-the-badge&logo=code&logoColor=white&labelColor=8a2be2" />
-  <img src="https://img.shields.io/badge/Data-Scientist-da70d6?style=for-the-badge&logo=chart-bar&logoColor=white&labelColor=8a2be2" />
-  <img src="https://img.shields.io/badge/Status-Available-ba55d3?style=for-the-badge&logo=handshake&logoColor=white&labelColor=8a2be2" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=QA+ENGINEERING;FRONTEND+DEVELOPMENT;UI%2FUX+DESIGN+%26+PROTOTYPING;TEST+AUTOMATION+%26+QUALITY+ASSURANCE" alt="Professional Headline" />
+</p>
+
+<!-- Professional Badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-00D9FF?style=for-the-badge&logo=clockify&logoColor=white&labelColor=0A192F" />
+  <img src="https://img.shields.io/badge/Projects-30%2B%20Completed-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0A192F" />
+  <img src="https://img.shields.io/badge/Status-Available%20for%20Hire-00FF87?style=for-the-badge&logo=handshake&logoColor=white&labelColor=0A192F" />
 </p>
 
 </div>
-
-## 🌸 Professional Overview
-
-I am a Frontend Developer and UI/UX Designer specializing in creating exceptional digital experiences through intuitive interface design and seamless user interactions. My expertise spans the complete frontend development lifecycle, from user research and wireframing to implementing responsive, accessible web applications.
-
-I focus on developing modern, scalable frontend solutions while applying user-centered design principles. I combine cutting-edge frontend frameworks with comprehensive UI/UX methodologies to deliver solutions that drive engagement and exceed user expectations.
-
-My approach emphasizes the synthesis of technical proficiency and design thinking, creating applications that function flawlessly across all platforms while providing users with intuitive, memorable experiences.
 
 ---
 
+<!-- ===================================================================================== -->
+<!--                            PROFESSIONAL SUMMARY                                       -->
+<!-- ===================================================================================== -->
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+## 📋 EXECUTIVE SUMMARY
 
+```yaml
+professional_profile:
+  name: "Dasun Wijayathilaka"
+  title: "QA Engineering Intern | Frontend Developer | UI/UX Designer"
 
-<summary><h2><img src="https://media.giphy.com/media/K4ZVFOtHwuRxkZ4qrq/giphy.gif" width="30"> ACHIEVEMENT DATABASE</h2></summary>
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=dasunwijayathilaka&theme=radical&no-frame=true&row=1&column=6&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-  </a>
-</p>
-
-
-
-## <img src="https://media.giphy.com/media/VNVI5RZDTyGm0hzYtY/giphy.gif" width="30"> <strong>TECH ARSENAL 🦁</strong>
-
-### 🎨 Frontend Mastery
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=html" width="60"/>
-        <br><strong>🏗️ HTML5</strong>
-        <br><sub>Semantic Structure</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=css" width="60"/>
-        <br><strong>🎨 CSS3</strong>
-        <br><sub>Advanced Styling</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=js" width="60"/>
-        <br><strong>⚡ JavaScript</strong>
-        <br><sub>ES6+ Modern JS</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=ts" width="60"/>
-        <br><strong>🔷 TypeScript</strong>
-        <br><sub>Type Safety</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=react" width="60"/>
-        <br><strong>⚛️ React</strong>
-        <br><sub>Component Library</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=nextjs" width="60"/>
-        <br><strong>▲ Next.js</strong>
-        <br><sub>Full-Stack React</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=tailwind" width="60"/>
-        <br><strong>🌊 Tailwind</strong>
-        <br><sub>Utility-First CSS</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=bootstrap" width="60"/>
-        <br><strong>🅱️ Bootstrap</strong>
-        <br><sub>Responsive Design</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=materialui" width="60"/>
-        <br><strong>🎭 Material UI</strong>
-        <br><sub>Design System</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=sass" width="60"/>
-        <br><strong>💎 Sass</strong>
-        <br><sub>CSS Preprocessor</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-### ⚙️ Backend Engineering
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=nodejs" width="60"/>
-        <br><strong>🟢 Node.js</strong>
-        <br><sub>Server Runtime</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=python" width="60"/>
-        <br><strong>🐍 Python</strong>
-        <br><sub>Versatile Language</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=java" width="60"/>
-        <br><strong>☕ Java</strong>
-        <br><sub>Enterprise Solutions</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=express" width="60"/>
-        <br><strong>🚂 Express</strong>
-        <br><sub>Web Framework</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=spring" width="60"/>
-        <br><strong>🌸 Spring</strong>
-        <br><sub>Java Framework</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-### 🗄️ Database & Storage
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=mongodb" width="60"/>
-        <br><strong>🍃 MongoDB</strong>
-        <br><sub>NoSQL Database</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=mysql" width="60"/>
-        <br><strong>🐬 MySQL</strong>
-        <br><sub>Relational DB</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=postgres" width="60"/>
-        <br><strong>🐘 PostgreSQL</strong>
-        <br><sub>Advanced SQL</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=redis" width="60"/>
-        <br><strong>🔴 Redis</strong>
-        <br><sub>In-Memory Cache</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=firebase" width="60"/>
-        <br><strong>🔥 Firebase</strong>
-        <br><sub>BaaS Platform</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-### ☁️ Cloud & DevOps
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=aws" width="60"/>
-        <br><strong>☁️ AWS</strong>
-        <br><sub>Cloud Services</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=gcp" width="60"/>
-        <br><strong>🌐 GCP</strong>
-        <br><sub>Google Cloud</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=docker" width="60"/>
-        <br><strong>🐳 Docker</strong>
-        <br><sub>Containerization</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=kubernetes" width="60"/>
-        <br><strong>⚓ Kubernetes</strong>
-        <br><sub>Orchestration</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=nginx" width="60"/>
-        <br><strong>🔄 Nginx</strong>
-        <br><sub>Web Server</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-### 🛠️ Development Tools
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=vscode" width="60"/>
-        <br><strong>📝 VS Code</strong>
-        <br><sub>Code Editor</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=git" width="60"/>
-        <br><strong>🌿 Git</strong>
-        <br><sub>Version Control</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=github" width="60"/>
-        <br><strong>🐙 GitHub</strong>
-        <br><sub>Code Hosting</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=postman" width="60"/>
-        <br><strong>📮 Postman</strong>
-        <br><sub>API Testing</sub>
-      </td>
-      <td align="center" width="150">
-        <img src="https://skillicons.dev/icons?i=figma" width="60"/>
-        <br><strong>🎨 Figma</strong>
-        <br><sub>UI/UX Design</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-
-
-
-
-<img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/hr.gif" width="100%">
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> **SYSTEM ANALYTICS**
-
-<div align="center">
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&duration=2500&pause=800&color=FFD700&center=true&vCenter=true&random=false&width=850&lines=J.A.R.V.I.S.+SECURITY+PROTOCOL+ACTIVATED;IRON-CLAD+ZERO-TRUST+FRAMEWORKS;QUANTUM-RESISTANT+ARC+REACTOR+ENCRYPTION;MARK+VII+CLOUD+SECURITY+AUTOMATION)](https://git.io/typing-svg)
-
-<img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/hr.gif" width="100%">
+  expertise:
+    - "Quality Assurance & Test Manual & Automation"
+    - "Frontend Development"
+    - "User Interface Design & User Experience Testing"
+    - "Manual & Automated Testing Strategies"
+    - "Bug Tracking & Issue Resolution"
   
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=dasunwijayathilaka&show_icons=true&count_private=true&title_color=f637ec&icon_color=00d7fe&text_color=c9d1d9&bg_color=0d1117&border_color=f637ec&hide_border=false&show_owner=true" alt="GitHub Stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasunwijayathilaka&layout=compact&title_color=f637ec&text_color=00d7fe&bg_color=0d1117&border_color=f637ec&hide_border=false" />
-</div>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dasunwijayathilaka&theme=radical&hide_border=false&stroke=f637ec&background=0d1117&ring=f637ec&fire=00d7fe&currStreakLabel=00d7fe" alt="GitHub Streak Stats" />
-</p>
-
-
-
-
-
-<!-- GitHub Activity Graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dasunwijayathilaka&bg_color=0d1117&color=f637ec&line=00d7fe&point=ff9e00&area=true&hide_border=false&area_color=f637ec44" alt="Activity Graph" />
-</p>
-
-<img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/hr.gif" width="100%">
-
-
-
-
-<img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/hr.gif" width="100%">
-
-## <img src="https://media.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.gif" width="30"> **NETWORK CONNECTIONS**
-
-<p align="center">
-  <a href="https://linkedin.com/in/yourprofile" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white&color=0d1117&logoColor=f637ec&borderColor=f637ec" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/yourprofile" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white&color=0d1117&logoColor=f637ec" alt="Instagram" />
-  </a>
-  <a href="https://facebook.com/yourprofile" target="_blank">
-    <img src="https://img.shields.io/badge/-Facebook-%231877F2?style=for-the-badge&logo=facebook&logoColor=white&color=0d1117&logoColor=f637ec" alt="Facebook" />
-  </a>
-</p>
-
-
-
-<img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/hr.gif" width="100%">
+  core_competencies:
+    testing: ["Manual Testing", "Test Case Design", "Bug Reporting"]
+    automation: ["Selenium", "Cypress", "Postman"]
+    frontend: ["React.js", "TypeScript", "HTML/CSS", "JavaScript", "Responsive Design"]
+    design: ["Figma", "UI/UX Testing"]
+    tools: ["JIRA", "Git/GitHub"]
+    methodologies: ["Agile/Scrum"]
+  
+  current_mission: "Ensuring software quality through rigorous testing while leveraging frontend and design expertise to identify user-centric issues"
+  
+```
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&customColorList=2,12,19,24,27&section=footer&text=SYSTEM%20INITIALIZED%20WITH%20%E2%9D%A4%EF%B8%8F%20BY%20DASUN%20WIJAYATHILAKA%20&fontSize=16&fontColor=f637ec&animation=fadeIn" />
+
+### 🎯 Core Value Proposition
+*Creating bug-free, user-friendly applications through testing, development, and design.*
+
+</div>
+
+---
+
+<!-- ===================================================================================== -->
+<!--                          TECHNOLOGY STACK MATRIX                                      -->
+<!-- ===================================================================================== -->
+
+## 🛠️ TECHNOLOGY STACK
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### Frontend Development
+```typescript
+const frontendStack = {
+  languages: ["JavaScript", "TypeScript", "HTML", "CSS"],
+  frameworks: ["React.js", "Next.js", "Vue.js"],
+  styling: ["Tailwind CSS", "Styled Components", "SCSS"],
+  stateManagement: ["Redux", "Context API"],
+  testing: ["React Testing Library", "Cypress"]
+};
+```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,redux,vue" />
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+### Backend Development
+```python
+backend_stack = {
+    "languages": ["Node.js", "Python", "Java"],
+    "frameworks": ["Express.js", "NestJS", "Spring Boot"],
+    "databases": ["MongoDB", "MySQL"],
+    "apis": ["REST",],
+    "authentication": ["JWT", "OAuth 2.0"]
+}
+```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,java,spring,mongodb,mysql" />
+</p>
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### DevOps & Cloud
+```bash
+  "Docker & Kubernetes"
+  "AWS"
+  "Google Cloud Platform"
+  "Nginx"
+)
+```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,nginx,linux" />
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+### Design & Tools
+```json
+{
+  "design": ["Figma"],
+  "version_control": ["Git", "GitHub", "GitLab"],
+  "project_management": ["Jira"],
+  "api_testing": ["Postman"],
+  "ide": ["VS Code", "WebStorm", "IntelliJ IDEA"]
+}
+```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,git,github,gitlab,vscode,postman" />
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================================================================================== -->
+<!--                          PERFORMANCE METRICS                                          -->
+<!-- ===================================================================================== -->
+
+## 📊 PERFORMANCE ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dasunwijayathilaka&show_icons=true&theme=react&hide_border=true&bg_color=0A192F&title_color=00D9FF&icon_color=00D9FF&text_color=8892B0&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=dasunwijayathilaka&theme=react&hide_border=true&background=0A192F&stroke=00D9FF&ring=00D9FF&fire=00FF87&currStreakLabel=00D9FF&sideLabels=00D9FF&dates=8892B0" alt="GitHub Streak" />
+
+</div>
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasunwijayathilaka&layout=compact&theme=react&hide_border=true&bg_color=0A192F&title_color=00D9FF&text_color=8892B0&langs_count=8" alt="Top Languages" />
+  
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dasunwijayathilaka&theme=react&utcOffset=5.5" alt="Productive Time" />
+</div>
+
+<br/>
+
+<!-- Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dasunwijayathilaka&bg_color=0A192F&color=00D9FF&line=00D9FF&point=00FF87&area=true&hide_border=true&area_color=00D9FF" width="100%" alt="Contribution Graph"/>
+
+---
+
+<!-- ===================================================================================== -->
+<!--                          ACHIEVEMENTS & CERTIFICATIONS                                -->
+<!-- ===================================================================================== -->
+
+
+
+<!-- ===================================================================================== -->
+<!--                          PROFESSIONAL SERVICES                                        -->
+<!-- ===================================================================================== -->
+
+## 💼 PROFESSIONAL SERVICES
+<div align="center">
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 🔍 QA & Testing
+*Ensuring software quality through comprehensive testing strategies*
+
+**Services:**
+- Manual & Automated Testing
+- Test Case Design
+- Bug Tracking & Reporting
+- API & Integration Testing
+
+</td>
+<td width="33%" align="center">
+
+### 💻 Frontend Development
+*Building responsive, performant web applications*
+
+**Services:**
+- React/Next.js Development
+- TypeScript Implementation
+- Responsive Web Design
+- Performance Optimization
+
+</td>
+<td width="33%" align="center">
+
+### 🎨 UI/UX Design
+*Creating intuitive, user-centered design solutions*
+
+**Services:**
+- Wireframing & Prototyping
+- Design Systems
+- Usability Testing
+- Accessibility Compliance
+
+</td>
+</tr>
+</table>
+</div>
+---
+
+<!-- ===================================================================================== -->
+<!--                          WORK METHODOLOGY                                             -->
+<!-- ===================================================================================== -->
+
+
+
+<!-- ===================================================================================== -->
+<!--                          CONTACT & COLLABORATION                                      -->
+<!-- ===================================================================================== -->
+
+## 📬 PROFESSIONAL CONTACT
+
+<div align="center">
+
+### Let's Build Something Amazing Together
+
+<p align="center">
+  <a href="https://linkedin.com/in/yourprofile">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A192F" />
+  </a>
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A192F" />
+  </a>
+  <a href="https://yourportfolio.com">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A192F" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yourprofile">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0A192F" />
+  </a>
+  <a href="https://medium.com/@yourprofile">
+    <img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white&labelColor=0A192F" />
+  </a>
+</p>
+
+---
+
+### 📊 Weekly Development Breakdown
+
+<!--START_SECTION:waka-->
+```text
+TypeScript   12 hrs 30 mins  ████████████░░░░░   48.5%
+React        8 hrs 15 mins   ████████░░░░░░░░░   32.0%
+Python       3 hrs 45 mins   ███░░░░░░░░░░░░░░   14.5%
+CSS/SCSS     1 hr 18 mins    █░░░░░░░░░░░░░░░░    5.0%
+```
+<!--END_SECTION:waka-->
+
+---
+
+### 💡 Professional Philosophy
+
+> *"Excellence is not a destination; it is a continuous journey that never ends."*
+> 
+> — **Brian Tracy**
+
+<br/>
+
+**Core Principles:**
+- ✨ **Quality First:** Every line of code matters
+- 🎯 **User-Centric:** Design with empathy, build with purpose
+- 🚀 **Continuous Learning:** Stay ahead of the technology curve
+- 🤝 **Collaboration:** Great products are built by great teams
+- 📈 **Data-Driven:** Let metrics guide decisions
+
+</div>
+
+---
+
+<!-- ===================================================================================== -->
+<!--                          VISITOR ANALYTICS                                            -->
+<!-- ===================================================================================== -->
+
+<div align="center">
+
+### 📈 Profile Analytics
+
+![Profile Views](https://komarev.com/ghpvc/?username=dasunwijayathilaka&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/dasunwijayathilaka?style=for-the-badge&color=00D9FF&labelColor=0A192F&logo=github)
+![Stars](https://img.shields.io/github/stars/dasunwijayathilaka?style=for-the-badge&color=00FF87&labelColor=0A192F&logo=github)
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,14,18,20,24&section=footer" />
+
+**© 2024 Dasun Wijayathilaka | Building the Future, One Commit at a Time** 🚀
+
 </div>
