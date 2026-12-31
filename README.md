@@ -20,6 +20,18 @@
 
 <img src="rings.svg" width="100%" alt="Tool usage across five projects" />
 
+<br/><br/>
+
+<img src="donuts.svg" width="100%" alt="Share of automated tests and fixed defects by project" />
+
+<br/><br/>
+
+<img src="matrix.svg" width="100%" alt="Test coverage map across five projects" />
+
+<br/><br/>
+
+<img src="apiflow.svg" width="100%" alt="Animated negative API test" />
+
 </div>
 
 ## ✦ Selected Work
