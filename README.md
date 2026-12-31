@@ -1,367 +1,694 @@
-<!--
-╔════════════════════════════════════════════════════════════════════════════════╗
-║  TODO BEFORE PUBLISHING (delete this comment afterwards)                       ║
-║  1. Replace YOUR_LINKEDIN / YOUR_EMAIL / YOUR_PORTFOLIO / YOUR_MEDIUM          ║
-║  2. Confirm the GitHub username "dasunwijayathilaka" is correct                ║
-║  3. Replace the placeholder rows in "Featured Projects" with real repos        ║
-║  4. Confirm the "30+ Projects" and "2+ Years" numbers are accurate             ║
-║  5. Update the Sprint Board so it matches what you are really working on       ║
-╚════════════════════════════════════════════════════════════════════════════════╝
--->
+<a id="top"></a>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&section=header&height=280&color=0:000000,45:052E16,100:22C55E&text=DASUN%20WIJAYATHILAKA&fontSize=44&fontColor=ECFDF5&fontAlign=50&fontAlignY=42&animation=fadeIn&desc=QA%20Engineer%20%C2%B7%20Frontend%20Developer%20%C2%B7%20UI%2FUX%20Designer&descSize=18&descColor=BBF7D0&descAlignY=62" width="100%" alt="header" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=22C55E&center=true&vCenter=true&width=780&height=48&lines=%24+npm+run+test+--+dasun;%E2%9C%94+11+tests+passed+%E2%80%A2+0+failed;QA+Engineer+%E2%80%A2+Frontend+Dev+%E2%80%A2+UI%2FUX+Designer;Open+to+work+%E2%80%94+let%27s+ship+quality" alt="Typing headline" />
-</a>
+<img src="./assets/hero.svg" width="100%" alt="Dasun Wijayathilaka, Aspiring QA Engineer" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/BUILD-PASSING-22C55E?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0A0F0D" />
-<img src="https://img.shields.io/badge/EXPERIENCE-2%2B%20YEARS-16A34A?style=for-the-badge&labelColor=0A0F0D" />
-<img src="https://img.shields.io/badge/PROJECTS-30%2B-A3E635?style=for-the-badge&labelColor=0A0F0D" />
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-F59E0B?style=for-the-badge&labelColor=0A0F0D" />
+<a href="https://dasuntharaka.dev/"><img src="https://img.shields.io/badge/Portfolio-dasuntharaka.dev-34D399?style=for-the-badge&labelColor=070B14&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/dasunwijayathilaka"><img src="https://img.shields.io/badge/LinkedIn-Connect-22D3EE?style=for-the-badge&labelColor=070B14&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:dasunwijayathilaka@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-A78BFA?style=for-the-badge&labelColor=070B14&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Sri%20Lanka-UTC%2B05%3A30-FBBF24?style=for-the-badge&labelColor=070B14" alt="Sri Lanka" />
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-22C55E?style=flat-square&logo=vercel&logoColor=white" /></a>
-<a href="https://medium.com/@YOUR_MEDIUM"><img src="https://img.shields.io/badge/Medium-1F2937?style=flat-square&logo=medium&logoColor=white" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=760&height=44&lines=Manual+%2B+Automation+Testing;REST+API+Testing+with+Postman+and+Supertest;Vitest+%E2%80%A2+Playwright+%E2%80%A2+GitHub+Actions;Seeking+a+QA+Internship" alt="What I do" />
+
+<br/><br/>
+
+**[About](#about)** &nbsp;·&nbsp;
+**[Dashboard](#dashboard)** &nbsp;·&nbsp;
+**[Skills](#skills)** &nbsp;·&nbsp;
+**[Projects](#projects)** &nbsp;·&nbsp;
+**[Process](#process)** &nbsp;·&nbsp;
+**[Code](#code)** &nbsp;·&nbsp;
+**[Learning](#learning)** &nbsp;·&nbsp;
+**[Contact](#contact)**
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="about"></a>
+
+## 👋 About Me
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+I'm a **final-year Computer Science Diploma student at IJSE**, building my career in **Software Quality Assurance**.
+
+I don't only test applications. I've built full-stack ones too, so I know where bugs like to hide:
+
+- 🔐 **Authorization** — who can do what, and who must not
+- 🗄️ **Data integrity** — constraints, rollbacks, migrations
+- ⚡ **Concurrency** — two users, one slot
+- 🔁 **State changes** — the transitions that should be impossible
+- 🚦 **Limits** — rate limits, capacity and boundaries
+
+I'm looking for a **QA internship** where I can apply functional, API and automation testing.
+
+</td>
+<td width="42%" valign="top">
+
+```yaml
+tester:
+  name: Dasun Wijayathilaka
+  role: Aspiring QA Engineer
+  location: Sri Lanka
+  education: CS Diploma, IJSE
+  focus:
+    - functional testing
+    - API testing
+    - automation testing
+  learning:
+    - Jira
+    - Agile / Scrum
+    - SDLC and STLC
+  languages:
+    - Sinhala
+    - English
+  status: open_to_internship
+```
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="./assets/terminal.svg" width="100%" alt="Test run summary: 686 automated tests across 5 projects" />
+</div>
+
+> [!TIP]
+> **For recruiters in a hurry:** start with [Release Readiness](#p2) and [QA Test Management](#p3). Both are built around QA work itself.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="dashboard"></a>
+
+## 📊 Quality Dashboard
+
+<div align="center">
+
+<img src="./assets/metrics.svg" width="100%" alt="686 automated tests, 77 Playwright checks, 17 defects fixed, 5 projects" />
+
+<br/><br/>
+
+<img src="./assets/test-bars.svg" width="100%" alt="Automated tests per project" />
+
+</div>
+
+<details>
+<summary><b>🔎 How these numbers are counted</b></summary>
+
+<br/>
+
+| Project | Automated tests | Browser checks | Defects fixed | Recorded result |
+|:--|--:|--:|--:|:--|
+| Auralith AI | 481 | — | — | 476 passed, 5 platform-dependent skipped |
+| Release Readiness System | 46 | 66 | — | 6 Vitest suites; Playwright passing in final runs |
+| QA Test Management Platform | 68 | — | 3 product + 2 harness | 7 files, 0 failed |
+| Smart Online Examination System | 54 | smoke checks | 6 | 4 files |
+| Care Queue | 37 | 11 | 6 | 3 consecutive green runs |
+| **Total** | **686** | **77** | **15 product + 2 harness** | Local and CI verification |
+
+These are point-in-time results from development and test environments, not a live monitor.
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="skills"></a>
+
+## 🧰 Skills and Toolbelt
+
+<div align="center">
+
+<img src="./assets/stack-bars.svg" width="100%" alt="Tool usage across five projects" />
 
 </div>
 
 <br/>
 
-> [!CAUTION]
-> **Bugs love edge cases. So do I.** Find them early, report them clearly, verify the fix.
-
----
-
-## 🟢 01 // RUN SUMMARY
-
-```text
- RUNS  dasun-wijayathilaka/profile
-
- PASS  suites/quality-engineering.spec
-   ✔ writes clear, reproducible bug reports
-   ✔ designs test cases that cover edge and negative paths
-   ✔ automates regression with Selenium and Cypress
-   ✔ validates APIs with Postman
-
- PASS  suites/frontend-engineering.spec
-   ✔ builds responsive UIs with React, Next.js and TypeScript
-   ✔ tests components with React Testing Library
-   ✔ ships accessible, performance-minded interfaces
-
- PASS  suites/design.spec
-   ✔ prototypes in Figma and runs usability tests
-   ✔ thinks like a user before thinking like a developer
-
- PASS  suites/teamwork.spec
-   ✔ works in Agile / Scrum with JIRA
-   ✔ collaborates closely with developers and designers
-
- Test Suites:  4 passed, 4 total
- Tests:        11 passed, 11 total
- Experience:   2+ years
- Status:       open to work
-```
-
----
-
-## 🟢 02 // QUALITY GATE
-
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
-<h3>✅ My Definition of Done</h3>
+### 🧪 Testing
 
-- [x] Requirements clarified **before** testing starts
-- [x] Edge cases and negative paths covered
-- [x] API **and** UI layers verified
-- [x] Bug reports reproducible, with evidence attached
-- [x] Regression suite green
-- [x] Responsive and accessibility checks passed
+![Manual](https://img.shields.io/badge/Manual_Testing-34D399?style=flat-square&labelColor=070B14)
+![Functional](https://img.shields.io/badge/Functional-34D399?style=flat-square&labelColor=070B14)
+![Regression](https://img.shields.io/badge/Regression-34D399?style=flat-square&labelColor=070B14)
+![Smoke](https://img.shields.io/badge/Smoke-34D399?style=flat-square&labelColor=070B14)
+![E2E](https://img.shields.io/badge/End--to--End-34D399?style=flat-square&labelColor=070B14)
+![Planning](https://img.shields.io/badge/Test_Planning-34D399?style=flat-square&labelColor=070B14)
+![Cases](https://img.shields.io/badge/Test_Case_Docs-34D399?style=flat-square&labelColor=070B14)
+![Defects](https://img.shields.io/badge/Defect_Reporting-34D399?style=flat-square&labelColor=070B14)
+![RBAC](https://img.shields.io/badge/Role--Based_Access-34D399?style=flat-square&labelColor=070B14)
 
 </td>
-<td width="45%" valign="top">
+<td width="50%" valign="top">
 
-<h3>🎯 What this means for your team</h3>
+### 🔌 API and Database
 
-Fewer surprises in production.<br/>
-Faster developer feedback loops.<br/>
-Releases you can sign off with confidence.<br/>
-A tester who also understands the code and the design.
+![REST](https://img.shields.io/badge/REST_API_Testing-22D3EE?style=flat-square&labelColor=070B14)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![HTTP](https://img.shields.io/badge/HTTP_Status_Codes-22D3EE?style=flat-square&labelColor=070B14)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-22D3EE?style=flat-square&labelColor=070B14)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Integrity](https://img.shields.io/badge/Data_Integrity-22D3EE?style=flat-square&labelColor=070B14)
+![Constraints](https://img.shields.io/badge/Constraint_Validation-22D3EE?style=flat-square&labelColor=070B14)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🤖 Automation and CI
+
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Supertest](https://img.shields.io/badge/Supertest-374151?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Gitleaks](https://img.shields.io/badge/Gitleaks-DC2626?style=flat-square)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+</td>
+<td valign="top">
+
+### 💻 Programming
+
+<img src="https://skillicons.dev/icons?i=ts,js,java,py,nodejs,express,react&theme=dark" alt="TypeScript, JavaScript, Java, Python, Node.js, Express, React" />
+
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 
 </td>
 </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🟢 03 // TOOLBELT
+<a id="projects"></a>
 
-<table>
-<tr>
-<td width="22%" valign="top"><b>🧪 QA & Testing</b></td>
-<td>
+## 🚀 Project Case Studies
 
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-<img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-<img src="https://img.shields.io/badge/Manual%20Testing-22C55E?style=for-the-badge&labelColor=0A0F0D" />
-<img src="https://img.shields.io/badge/Bug%20Reporting-EF4444?style=for-the-badge&labelColor=0A0F0D" />
+<div align="center">
 
-</td>
-</tr>
-<tr>
-<td valign="top"><b>💻 Frontend</b></td>
-<td>
+| # | Project | Focus | Headline evidence | Open |
+|:--:|:--|:--|:--|:--:|
+| 01 | [Auralith AI](#p1) | Regression and data checks | 481-test suite | [Repo ↗](https://github.com/dasunwijayathilaka/auralith-ai-showcase) |
+| 02 | [Release Readiness](#p2) | Quality gates and roles | 46 API tests + 66 checks | [Repo ↗](https://github.com/dasunwijayathilaka/release-readiness-system) |
+| 03 | [QA Test Management](#p3) | Test and defect tracking | 68 tests, 0 failed | [Repo ↗](https://github.com/dasunwijayathilaka/qa-test-management-platform) |
+| 04 | [Online Examination](#p4) | Access control and regression | 54 tests, 6 defects fixed | — |
+| 05 | [Care Queue](#p5) | Race conditions | 6 bookings vs capacity 3 | [Repo ↗](https://github.com/dasunwijayathilaka/appointment-queue-System-Project) |
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,redux,vue&theme=dark" />
+</div>
 
-</td>
-</tr>
-<tr>
-<td valign="top"><b>⚙️ Backend</b></td>
-<td>
+<a id="p1"></a>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,java,spring,mongodb,mysql&theme=dark" />
+### 01 · 🧠 Auralith AI
 
-</td>
-</tr>
-<tr>
-<td valign="top"><b>☁️ DevOps & Cloud</b></td>
-<td>
+> A full-stack AI workspace with secure accounts, conversational AI, project workspaces and document knowledge.
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,nginx,linux&theme=dark" />
+![React](https://img.shields.io/badge/React-070B14?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-070B14?style=flat-square&logo=typescript)
+![Fastify](https://img.shields.io/badge/Fastify-070B14?style=flat-square&logo=fastify)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-070B14?style=flat-square&logo=postgresql)
+![Vitest](https://img.shields.io/badge/Vitest-070B14?style=flat-square&logo=vitest)
 
-</td>
-</tr>
-<tr>
-<td valign="top"><b>🎨 Design & Workflow</b></td>
-<td>
-
-<img src="https://skillicons.dev/icons?i=figma,git,github,gitlab,vscode,webstorm,idea,postman&theme=dark" />
-
-</td>
-</tr>
-</table>
-
----
-
-## 🟢 04 // HOW I TEST
-
-### The test pyramid I build on
-
-```text
-              ╱╲
-             ╱  ╲
-            ╱ EX ╲
-           ╱──────╲
-          ╱   UI   ╲
-         ╱──────────╲
-        ╱    API     ╲
-       ╱──────────────╲
-      ╱ COMPONENT/UNIT ╲
-     ╱──────────────────╲
-```
-
-| Layer | Focus | Tools |
-|:--|:--|:--|
-| **EX** · Exploratory | Usability, accessibility, "what would a real user try?" | Manual · Browser DevTools · Figma |
-| **UI** · End-to-end | Critical user journeys, cross-browser regression | Cypress · Selenium |
-| **API** · Integration | Status codes, payloads, auth flows, contracts | Postman |
-| **Component / Unit** | Fast feedback, close to the code | React Testing Library |
-
-### Bug triage matrix
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#052E16', 'primaryTextColor': '#ECFDF5', 'primaryBorderColor': '#22C55E', 'lineColor': '#22C55E', 'quadrant1Fill': '#450A0A', 'quadrant2Fill': '#422006', 'quadrant3Fill': '#0A0F0D', 'quadrant4Fill': '#052E16', 'quadrant1TextFill': '#FCA5A5', 'quadrant2TextFill': '#FCD34D', 'quadrant3TextFill': '#9CA3AF', 'quadrant4TextFill': '#86EFAC', 'quadrantPointFill': '#22C55E', 'quadrantPointTextFill': '#ECFDF5', 'quadrantTitleFill': '#ECFDF5', 'quadrantXAxisTextFill': '#9CA3AF', 'quadrantYAxisTextFill': '#9CA3AF'}}}%%
-quadrantChart
-    title Severity vs Priority
-    x-axis Low Priority --> High Priority
-    y-axis Low Severity --> High Severity
-    quadrant-1 Fix immediately
-    quadrant-2 Schedule soon
-    quadrant-3 Backlog
-    quadrant-4 Quick wins
-    Checkout blocked: [0.9, 0.9]
-    Rare crash on export: [0.3, 0.8]
-    Layout shift on mobile: [0.7, 0.35]
-    Typo in footer: [0.15, 0.1]
-```
-
-### How QA lands in the release flow
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'git0': '#22C55E', 'git1': '#A3E635', 'git2': '#F59E0B', 'gitBranchLabel0': '#0A0F0D', 'gitBranchLabel1': '#0A0F0D', 'gitBranchLabel2': '#0A0F0D', 'commitLabelColor': '#ECFDF5', 'commitLabelBackground': '#052E16'}}}%%
-gitGraph
-    commit id: "feature merged"
-    branch qa/regression-suite
-    checkout qa/regression-suite
-    commit id: "add Cypress smoke tests"
-    commit id: "add API assertions"
-    branch bugfix/checkout-coupon
-    checkout bugfix/checkout-coupon
-    commit id: "fix + retest"
-    checkout qa/regression-suite
-    merge bugfix/checkout-coupon
-    checkout main
-    merge qa/regression-suite tag: "release-ready"
-```
+| What I verified | Result (28 Nov 2026) |
+|:--|:--|
+| Vitest regression suite, 43 files | 481 tests: 476 passed, 5 skipped |
+| Lint, type-check and build | ✅ Passed |
+| Database migrations | ✅ 6 verified in a test database |
+| Constraints and transaction rollback | ✅ Verified |
+| Rate limit probe, 62 requests | ✅ 60 admitted, 2 rejected with HTTP 429 |
+| Registration, email verification, login | ✅ Verified in a local browser |
+| Workspace authorization and persistence | ✅ Verified in a local browser |
+| Secret scan with Gitleaks | ✅ 0 findings |
 
 <details>
-<summary><b>🤖 Sample Selenium (Python) test</b> <sub>(illustrative)</sub></summary>
+<summary><b>🗺️ Architecture</b></summary>
 
 <br/>
 
-```python
-from selenium import webdriver
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
+```mermaid
+flowchart LR
+    UI[React client] --> API[Fastify API]
+    API --> AUTH[Auth and sessions]
+    API --> WS[Workspaces and chats]
+    API --> DOC[Documents and retrieval]
+    API --> AI[AI provider]
+    AUTH --> DB[(PostgreSQL)]
+    WS --> DB
+    DOC --> DB
+```
 
+The source code is private. The public repository is a showcase, and the app is a locally verified MVP.
 
-def test_valid_coupon_enables_checkout():
-    driver = webdriver.Chrome()
-    try:
-        driver.get("https://staging.example.com/cart")
-        wait = WebDriverWait(driver, 10)
+</details>
 
-        driver.find_element(By.CSS_SELECTOR, "[data-test=coupon-input]").send_keys("SAVE10")
-        driver.find_element(By.CSS_SELECTOR, "[data-test=coupon-apply]").click()
+<a id="p2"></a>
 
-        checkout = wait.until(
-            EC.element_to_be_clickable((By.CSS_SELECTOR, "[data-test=checkout-btn]"))
-        )
-        assert checkout.is_enabled()
-    finally:
-        driver.quit()
+### 02 · 🚦 Release Readiness System
+
+> Plan releases, track checklist items, surface blockers, collect sign-offs and record deployments.
+
+![React](https://img.shields.io/badge/React-070B14?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-070B14?style=flat-square&logo=typescript)
+![Express](https://img.shields.io/badge/Express-070B14?style=flat-square&logo=express)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-070B14?style=flat-square&logo=postgresql)
+![Playwright](https://img.shields.io/badge/Playwright-070B14?style=flat-square)
+
+| Quality gate tested | Expected behaviour |
+|:--|:--|
+| Invalid state transition | Rejected with **HTTP 409** |
+| Self-approval | Blocked with **HTTP 403** |
+| Admin, manager and engineer roles | Role-based access enforced |
+| API and business rules | 46 tests across 6 Vitest suites |
+| End-to-end flows | 66-check Playwright suite, passing in final runs |
+| Dependency audit (9 Nov 2026) | 0 vulnerabilities |
+
+<details>
+<summary><b>🗺️ Release flow and QA evidence</b></summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    A[Plan release] --> B[Checklist]
+    B --> C{Blockers open?}
+    C -- Yes --> D[Resolve and retest]
+    D --> C
+    C -- No --> E[QA, security and ops sign-off]
+    E --> F[Record deployment]
+```
+
+📄 [Test plan](https://github.com/dasunwijayathilaka/release-readiness-system/blob/main/docs/test-plan.md) ·
+[Test cases](https://github.com/dasunwijayathilaka/release-readiness-system/blob/main/docs/test-cases.md) ·
+[Test results](https://github.com/dasunwijayathilaka/release-readiness-system/blob/main/docs/test-results.md) ·
+[Bug reports](https://github.com/dasunwijayathilaka/release-readiness-system/blob/main/docs/bug-reports.md)
+
+</details>
+
+<a id="p3"></a>
+
+### 03 · 🧾 QA Test Management Platform
+
+> A QA workspace for test cases, execution tracking and defect records.
+
+![React](https://img.shields.io/badge/React-070B14?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-070B14?style=flat-square&logo=typescript)
+![Express](https://img.shields.io/badge/Express-070B14?style=flat-square&logo=express)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-070B14?style=flat-square&logo=postgresql)
+![Supertest](https://img.shields.io/badge/Supertest-070B14?style=flat-square)
+
+| Feature | Detail |
+|:--|:--|
+| Test cases | Priority, type, steps, archive and restore |
+| Execution tracking | `pass` · `fail` · `blocked` · `not_run` |
+| Defects | Severity, status and links to failed executions |
+| Roles | `admin` · `qa_lead` · `tester` |
+| Dashboard | Coverage, pass rate and defect breakdowns |
+| Verification | 68 Vitest and Supertest tests, 7 files, 0 failed |
+| Defects found during verification | 3 product and 2 test-harness, all fixed |
+
+<details>
+<summary><b>🗺️ Traceability model</b></summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    P[Project] --> M[Module]
+    M --> TC[Test case]
+    TC --> EX[Execution]
+    EX -- fail --> DF[Defect]
+    DF --> RT[Retest]
+    RT --> EX
+```
+
+📄 [Test plan](https://github.com/dasunwijayathilaka/qa-test-management-platform/blob/main/docs/test-plan.md) ·
+[Test cases](https://github.com/dasunwijayathilaka/qa-test-management-platform/blob/main/docs/test-cases.md) ·
+[Test results](https://github.com/dasunwijayathilaka/qa-test-management-platform/blob/main/docs/test-results.md)
+
+</details>
+
+<a id="p4"></a>
+
+### 04 · 🎓 Smart Online Examination System
+
+> An online examination application, verified with automated tests and browser smoke checks.
+
+![Node.js](https://img.shields.io/badge/Node.js-070B14?style=flat-square&logo=nodedotjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-070B14?style=flat-square&logo=postgresql)
+![Vitest](https://img.shields.io/badge/Vitest-070B14?style=flat-square&logo=vitest)
+![Supertest](https://img.shields.io/badge/Supertest-070B14?style=flat-square)
+
+| What I did | Result |
+|:--|:--|
+| Automated tests | 54 tests across 4 files |
+| Browser smoke checks | ✅ Performed |
+| Defects found and fixed | 6 |
+| Regression coverage | ✅ Added for each defect |
+| Security finding | Included an access-control defect |
+
+<a id="p5"></a>
+
+### 05 · 🏥 Care Queue
+
+> Appointment booking and front-desk queue management with server-enforced slot capacity.
+
+![Node.js](https://img.shields.io/badge/Node.js-070B14?style=flat-square&logo=nodedotjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-070B14?style=flat-square&logo=postgresql)
+![Vitest](https://img.shields.io/badge/Vitest-070B14?style=flat-square&logo=vitest)
+![Playwright](https://img.shields.io/badge/Playwright-070B14?style=flat-square)
+
+| What I verified | Result |
+|:--|:--|
+| Automated tests | 37, with 3 consecutive green runs |
+| Playwright suite | 11 checks |
+| 6 parallel bookings, capacity 3 | ✅ 3 accepted, 3 rejected |
+| Queue race conditions | ✅ Verified |
+| Product defects found and fixed | 6 |
+
+<details>
+<summary><b>🗺️ The race condition, visualised</b></summary>
+
+<br/>
+
+```mermaid
+sequenceDiagram
+    participant U as 6 parallel users
+    participant API as Booking API
+    participant DB as PostgreSQL
+    U->>API: Book the same slot
+    API->>DB: Lock slot inside a transaction
+    DB-->>API: Capacity is 3
+    API-->>U: 3 × 201 Created
+    API-->>U: 3 × 409 Conflict
+```
+
+</details>
+
+<div align="right"><a href="#top">⬆ back to top</a></div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="process"></a>
+
+## 🔬 How I Test
+
+<div align="center">
+<img src="./assets/pipeline.svg" width="100%" alt="Analyse, plan, design, execute, report, retest" />
+</div>
+
+<br/>
+
+| Level | Question I ask | Tools |
+|:--|:--|:--|
+| 🧩 Unit and rules | Does each business rule hold? | Vitest |
+| 🔌 API | Are status codes, payloads and permissions right? | Supertest · Postman |
+| 🗄️ Database | Do constraints and rollbacks protect the data? | PostgreSQL · SQL |
+| 🖥️ End-to-end | Can a real user finish the journey? | Playwright |
+| 👀 Manual | What did automation miss? | Browser · screenshot review |
+| 🔐 Pipeline | Is anything broken or leaked? | GitHub Actions · Gitleaks |
+
+### ✅ My Definition of Done
+
+- [x] Requirements understood before testing starts
+- [x] Happy path, negative path and boundary cases covered
+- [x] Permissions checked for every role
+- [x] Data verified at the database level
+- [x] Each fixed defect has a regression test where practical
+- [x] Results recorded with a date, so they can be trusted
+
+### 🐞 Defect Life Cycle
+
+```mermaid
+stateDiagram-v2
+    [*] --> New
+    New --> Triaged
+    Triaged --> InProgress
+    InProgress --> Fixed
+    Fixed --> Retest
+    Retest --> Closed: passes
+    Retest --> Reopened: fails
+    Reopened --> InProgress
+    Closed --> [*]
+```
+
+### 🎚️ Severity Guide
+
+| Severity | Meaning | Example |
+|:--:|:--|:--|
+| 🔴 Critical | Security, data loss or a blocked core flow | A user reads another user's records |
+| 🟠 High | A major feature fails with no workaround | Booking cannot be completed |
+| 🟡 Medium | A feature fails but a workaround exists | A filter returns wrong rows |
+| 🟢 Low | Cosmetic or minor | Misaligned button on one screen size |
+
+<details>
+<summary><b>📝 My bug report template</b></summary>
+
+<br/>
+
+```markdown
+### [BUG-000] Short, specific title
+
+**Severity:** Critical | High | Medium | Low
+**Priority:** P1 | P2 | P3 | P4
+**Environment:** OS, browser, build or commit
+
+**Preconditions**
+- User role and test data
+
+**Steps to reproduce**
+1. ...
+2. ...
+3. ...
+
+**Expected result**
+What should happen.
+
+**Actual result**
+What happened instead.
+
+**Evidence**
+Screenshot, video, request and response, logs.
+
+**Retest**
+Build, date and result after the fix.
 ```
 
 </details>
 
 <details>
-<summary><b>🔌 Sample Postman assertions</b> <sub>(illustrative)</sub></summary>
+<summary><b>📋 Sample test cases</b></summary>
 
 <br/>
+
+| ID | Scenario | Type | Expected |
+|:--|:--|:--|:--|
+| TC-AUTH-01 | Sign in with valid credentials | Positive | Session created |
+| TC-AUTH-02 | Sign in with a wrong password | Negative | Generic error, no session |
+| TC-ROLE-01 | Engineer opens an admin-only action | Security | HTTP 403 |
+| TC-GATE-01 | Approve your own release | Security | HTTP 403 |
+| TC-GATE-02 | Skip a required release state | Negative | HTTP 409 |
+| TC-BOOK-01 | Book the last free place | Boundary | Booking accepted |
+| TC-BOOK-02 | Book a full slot | Boundary | HTTP 409 |
+| TC-RATE-01 | Exceed the request limit | Limit | HTTP 429 |
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="code"></a>
+
+## 👨‍💻 Testing in Code
+
+<sub>Short illustrative examples of my style. Routes and selectors are placeholders.</sub>
+
+<details open>
+<summary><b>⚡ Concurrency test with Vitest and Supertest</b></summary>
+
+```ts
+import request from 'supertest';
+import { describe, it, expect } from 'vitest';
+import { app } from '../src/app';
+
+describe('slot capacity', () => {
+  it('never oversells a slot under parallel requests', async () => {
+    const attempts = Array.from({ length: 6 }, (_, i) =>
+      request(app)
+        .post('/api/appointments')
+        .send({ slotId: 'slot-1', customerId: `customer-${i}` }),
+    );
+
+    const results = await Promise.all(attempts);
+    const statuses = results.map((r) => r.status);
+
+    expect(statuses.filter((s) => s === 201)).toHaveLength(3);
+    expect(statuses.filter((s) => s === 409)).toHaveLength(3);
+  });
+});
+```
+
+</details>
+
+<details>
+<summary><b>🎭 End-to-end test with Playwright</b></summary>
+
+```ts
+import { test, expect } from '@playwright/test';
+
+test('engineer cannot see admin user management', async ({ page }) => {
+  await page.goto('/login');
+  await page.getByLabel('Email').fill('engineer@example.com');
+  await page.getByLabel('Password').fill(process.env.TEST_PASSWORD!);
+  await page.getByRole('button', { name: 'Sign in' }).click();
+
+  await expect(page.getByRole('link', { name: 'Users' })).toHaveCount(0);
+});
+```
+
+</details>
+
+<details>
+<summary><b>📮 Postman assertions</b></summary>
 
 ```javascript
 pm.test('Status code is 200', () => pm.response.to.have.status(200));
 
-pm.test('Response time is under 500 ms', () => {
-  pm.expect(pm.response.responseTime).to.be.below(500);
+pm.test('Response is JSON', () => {
+  pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json');
 });
 
-pm.test('Payload contains the expected fields', () => {
-  const body = pm.response.json();
-  pm.expect(body).to.have.all.keys('id', 'email', 'role');
+pm.test('Password is never returned', () => {
+  pm.expect(pm.response.text()).to.not.include('password');
 });
 ```
 
 </details>
 
----
+<details>
+<summary><b>🗄️ SQL data integrity check</b></summary>
 
-## 🟢 05 // TELEMETRY
+```sql
+-- Any slot returned here has been oversold
+SELECT s.id, s.capacity, COUNT(a.id) AS booked
+FROM slots s
+JOIN appointments a ON a.slot_id = s.id
+WHERE a.status <> 'cancelled'
+GROUP BY s.id, s.capacity
+HAVING COUNT(a.id) > s.capacity;
+```
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="learning"></a>
+
+## 🎓 Education, Certifications and Growth
+
+### 🏫 Education
+
+| Period | Qualification | Institute |
+|:--|:--|:--|
+| Aug 2023 – Present | Diploma in Computer Science (Final Year) | Institute of Software Engineering (IJSE) |
+| 2020 – 2022 | G.C.E. Advanced Level (Commerce) | Gurulugomi Maha Vidyalaya |
+| 2022 · 2020 | NVQ Level 3 · Level 2, Computer Applications Assistant | Nature Volunteers Association |
+| 2009 – 2019 | G.C.E. Ordinary Level | Aluthgama National College |
+
+### 📜 Certificates and Course Completions
+
+| Provider | Courses | When |
+|:--|:--|:--|
+| **Postman Academy** | API Beginner Learning Path · API Prototyping Path | May 2025 |
+| **LinkedIn Learning** | Test Planning · Test Strategy · Test Management | Dec 2026 |
+| **LinkedIn Learning** | Bug Writing and Management · Understanding Manual Testing | Dec 2026 |
+
+### 🏆 Award
+
+> **Winner and Best Project Award — INNOVESTA 2024 (IJSE)**
+> Team NovaScript, March 2024. I worked on UI/UX design and testing tasks.
+
+### 🌱 Roadmap
+
+```mermaid
+timeline
+    title My QA journey
+    2024 : INNOVESTA winner and Best Project
+    2025 : Postman Academy API paths
+    2026 : Five verified projects : LinkedIn Learning QA courses
+    Next : Jira and Agile : SDLC and STLC : QA internship
+```
+
+| Now learning | Goal |
+|:--|:--|
+| 🧩 Jira | Manage defects and sprints the way teams do |
+| 🔄 Agile / Scrum | Contribute well in sprint ceremonies |
+| 🧭 SDLC and STLC | Connect testing to every delivery stage |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 📡 GitHub Activity
 
 <div align="center">
 
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=dasunwijayathilaka&show_icons=true&hide_border=false&border_color=14532D&border_radius=14&bg_color=0A0F0D&title_color=22C55E&icon_color=4ADE80&text_color=D1FAE5&ring_color=22C55E&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasunwijayathilaka&layout=compact&langs_count=8&hide_border=false&border_color=14532D&border_radius=14&bg_color=0A0F0D&title_color=22C55E&text_color=D1FAE5" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=dasunwijayathilaka&hide_border=false&border_radius=14&background=0A0F0D&border=14532D&stroke=14532D&ring=22C55E&fire=A3E635&currStreakLabel=22C55E&sideLabels=22C55E&currStreakNum=D1FAE5&sideNums=D1FAE5&dates=6B7280&card_width=520" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=dasunwijayathilaka&hide_border=true&border_radius=16&background=070B14&ring=34D399&fire=FBBF24&currStreakLabel=34D399&sideLabels=22D3EE&currStreakNum=E6EDF7&sideNums=E6EDF7&dates=8494B0" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dasunwijayathilaka&bg_color=0A0F0D&color=22C55E&line=22C55E&point=A3E635&area=true&area_color=22C55E&hide_border=true&radius=14" width="100%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dasunwijayathilaka&bg_color=070B14&color=22D3EE&line=34D399&point=A78BFA&area=true&area_color=34D399&hide_border=true&radius=16" width="100%" alt="Contribution graph" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=dasunwijayathilaka&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="Trophies" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dasunwijayathilaka/dasunwijayathilaka/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/dasunwijayathilaka/dasunwijayathilaka/output/snake.svg" width="100%" alt="Contribution snake animation" />
+</picture>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🟢 06 // TEST CASES — FEATURED PROJECTS
+<a id="contact"></a>
 
-<!-- Replace the placeholder rows with your real projects -->
-
-| ID | Project | Scenario | Stack | Result | Link |
-|:--:|:--|:--|:--|:--:|:--:|
-| `TC-001` | **Project One** | One-line description of what it does and the impact | `React` `TypeScript` `Tailwind` | ✅ Shipped | [Repo](https://github.com/dasunwijayathilaka/PROJECT_ONE) |
-| `TC-002` | **Project Two** | Automated suite covering the critical user journeys | `Cypress` `JavaScript` | ✅ Passing | [Repo](https://github.com/dasunwijayathilaka/PROJECT_TWO) |
-| `TC-003` | **Project Three** | API test collection with environment-based assertions | `Postman` `REST` | ✅ Passing | [Repo](https://github.com/dasunwijayathilaka/PROJECT_THREE) |
-| `TC-004` | **Project Four** | Mobile-first UI prototype and design system | `Figma` | ✅ Delivered | [Design](https://YOUR_PORTFOLIO) |
-
----
-
-## 🟢 07 // DELIVERABLES
-
-| Service | What you get | Tools |
-|:--|:--|:--|
-| 🔍 **QA & Testing** | Test plans, test cases, manual and automated runs, clear bug reports, regression packs | Selenium · Cypress · Postman · JIRA |
-| 💻 **Frontend Development** | Responsive, accessible, performance-tuned interfaces with component tests | React · Next.js · TypeScript · Tailwind |
-| 🎨 **UI/UX Design** | Wireframes, clickable prototypes, design systems, usability findings | Figma |
-
----
-
-## 🟢 08 // SPRINT BOARD
-
-| 📋 BACKLOG | 🔧 IN PROGRESS | ✅ DONE |
-|:--|:--|:--|
-| Performance & accessibility testing | Test automation framework (Cypress + Selenium) | Manual testing & defect reporting |
-| Land a full-time QA Engineer role 🎯 | Running automated tests in CI/CD pipelines | API testing with Postman |
-| | Deepening TypeScript & Next.js | Frontend with React & TypeScript |
-
----
-
-## 🟢 09 // DEPLOY: LET'S TALK
+## 🤝 Let's Work Together
 
 ```bash
 $ npm run hire:dasun
 
-> checking availability...      ✔ open to work
-> checking engagement types...  ✔ full-time · internship · freelance
-> checking response time...     ✔ usually within a day
-
-> [!] Ready to deploy. Contact details below.
+> role wanted .......... QA Internship
+> strengths ............ functional · API · automation
+> location ............. Sri Lanka
+> next step ............ send a message ✉️
 ```
 
 > [!IMPORTANT]
-> **Open to opportunities.** If you need someone who can test it, build it and design it, let's talk.
+> **Open to QA internship opportunities.** If your team needs a tester who reads code, checks the database and writes things down, let's talk.
 
 <div align="center">
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0F0D" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0F0D" /></a>
-<a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-Visit-22C55E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F0D" /></a>
-<a href="https://github.com/dasunwijayathilaka"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0F0D" /></a>
+<a href="mailto:dasunwijayathilaka@gmail.com"><img src="https://img.shields.io/badge/✉_Email_Me-34D399?style=for-the-badge&labelColor=070B14" alt="Email me" /></a>
+<a href="https://www.linkedin.com/in/dasunwijayathilaka"><img src="https://img.shields.io/badge/in_LinkedIn-22D3EE?style=for-the-badge&labelColor=070B14" alt="LinkedIn" /></a>
+<a href="https://dasuntharaka.dev/"><img src="https://img.shields.io/badge/🌐_Portfolio-A78BFA?style=for-the-badge&labelColor=070B14" alt="Portfolio" /></a>
 
 <br/><br/>
 
-> *"Excellence is not a destination; it is a continuous journey that never ends."*
-> — **Brian Tracy**
+<img src="./assets/footer.svg" width="100%" alt="Let's ship quality" />
 
-<br/>
+<img src="https://komarev.com/ghpvc/?username=dasunwijayathilaka&color=34D399&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 
-<img src="https://komarev.com/ghpvc/?username=dasunwijayathilaka&color=22C55E&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0A0F0D" />
-<img src="https://img.shields.io/github/followers/dasunwijayathilaka?style=for-the-badge&color=A3E635&labelColor=0A0F0D&logo=github" />
-<img src="https://img.shields.io/github/stars/dasunwijayathilaka?style=for-the-badge&color=F59E0B&labelColor=0A0F0D&logo=github" />
+**© 2026 Dasun Wijayathilaka**
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&section=footer&height=120&color=0:000000,45:052E16,100:22C55E" width="100%" alt="footer" />
-
-**© 2026 Dasun Wijayathilaka · All tests passing** ✔
+<a href="#top">⬆ Back to top</a>
 
 </div>
